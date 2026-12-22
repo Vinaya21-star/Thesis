@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/Code Artefact/
+/Code Artefact/*
+!/Code Artefact/Notebooks/
+/Code Artefact/Notebooks/*
+!/Code Artefact/Notebooks/MedSearch_R1_Complete_Final.ipynb
+!/Code Artefact/Notebooks/MedSearch_R1_Phase1_Phase2.ipynb
+!/Code Artefact/Notebooks/demo_gradio_final.ipynb
+!/Code Artefact/Notebooks/july_08.ipynb
